@@ -6,8 +6,10 @@ DEC-007, mỗi sinh vật chỉ cần 1 ảnh tĩnh, không làm nhân vật 3D 
 ## Đã duyệt
 
 - **Rồng Kẹo Bông v2** — nền vương quốc Kẹo Bông Gòn + cánh nhỏ xinh (Nguyen duyệt
-  2026-12-09). File gốc: `~/workspace/card-battle-kingdom-concept/assets/
-  media-generation-rong-keo-bong-bg-v2-*.webp`.
+  2026-12-09). File trong repo: `assets/media-generation-rong-keo-bong-bg-v2-0-
+  94243f75-ecf6-4911-8969-fc4feddc7fa9.webp` (244.012 byte), up qua giao diện web
+  GitHub ngày 2026-12-09, commit `cc4fcf2`. File gốc tại máy:
+  `~/workspace/card-battle-kingdom-concept/assets/`.
 
 ## Lưu ý kỹ thuật
 
