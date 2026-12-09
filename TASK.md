@@ -16,14 +16,16 @@
   miễn phí; chơi thử vòng đầu Nguyen chốt tạm ổn (DEC-004). ✅ 2026-12-09
 - **CARD-001 — Mẫu thẻ 2 lớp:** lớp bàn gọn + panel chi tiết khi bấm (DEC-008). ✅ 2026-12-09
 - **CARD-002 — Art Rồng Kẹo Bông v2:** nền vương quốc Kẹo Bông Gòn + cánh nhỏ xinh,
-  Nguyen duyệt ("Okay rất tốt"). Đổi font chữ nhẹ — để sau, không gấp. ✅ 2026-12-09
+  Nguyen duyệt ("Okay rất tốt"). Đổi font chữ nhẹ — để sau, không gấp. Art đã up
+  lên repo `assets/` (commit `cc4fcf2`). ✅ 2026-12-09
+- **DOC-002 — Khung repo:** README / TASK / CHANGELOG / VERSION / CLAUDE /
+  DECISION + docs đã đẩy lên repo `sugar-paws-kingdom` (commit `355a248`).
+  ✅ 2026-12-09
 - **DEV-001 — Bàn chơi thử:** Space "Bàn Cờ Thử Card Beasts Kingdom" — chạy đúng
   cơ chế v0.2 + Điểm Dấu Chân, 2 đội Kẹo Bông Gòn vs Kem Tuyết. ✅ 2026-12-09
 
 ## Đang mở — làm tiếp theo
 
-- **DOC-002 — Khung repo này:** README / TASK / CHANGELOG / VERSION / CLAUDE /
-  DECISION + docs. Chờ tạo repo `sugar-paws-kingdom` rồi đẩy lên.
 - **DOC-003 — Cập nhật `docs/the-bai-va-landscape.md` lên v0.2:** tài liệu hiện
   là bản đề xuất v0.1 (2026-12-07) — luật xây bộ "1 chính + 1 phụ" trong đó đã bị
   DEC-005 thay thế; cần sửa theo cơ chế v0.2 (bộ hỗn hợp, Weight ≤ 60, 24 lá).
